@@ -18,4 +18,6 @@ You can simply run artisan to re-seed tables without deleting existing informati
 
 	php artisan geonames:seed --update-files
 
+This operation takes about 180 minutes in a VM which I use on my laptop with 5400RPM drive and 2GB RAM allocated to VM. Depending on your indices, it may go faster or slower on your server (probably faster). However it is not of any consequence since tables should continue to be working during the process.
+
 **Note:** If you want to truncate the tables you may use the _--refresh_ option of the seed command. However this will delete all existing records in geonames tables. Therefore if your site is using the records, you will have problems until they are re-populated.
