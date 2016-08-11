@@ -1,3 +1,9 @@
-Home
+[Home](https://github.com/yurtesen/geonames/wiki)
+
+* [Updating Records](https://github.com/yurtesen/geonames/wiki/Updating-Records)
+
+Models
+* [GeonamesGeoname](https://github.com/yurtesen/geonames/wiki/Model:-GeonamesGeoname)
+
 Examples
-* TypeAhead
+* [Typeahead](https://github.com/yurtesen/geonames/wiki/Example:-Typeahead)
