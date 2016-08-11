@@ -1,5 +1,3 @@
-# Updating Records
-
 Geonames provide only updates for previous day only. It is not very convenient to use because you would need to regularly fetch the file everyday. While this can be scripted, you can never find out what was changed, if for some reason you can't fetch the file for a day.
 
 Unfortunately currently the daily update files are not supported. But there is a workaround for this problem.
