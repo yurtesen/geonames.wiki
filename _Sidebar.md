@@ -1,7 +1,6 @@
 **Wiki**
 
 * [Home](https://github.com/yurtesen/geonames/wiki)
-
 * [Updating Records](https://github.com/yurtesen/geonames/wiki/Updating-Records)
 
 **Models**
