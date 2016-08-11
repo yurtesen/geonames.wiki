@@ -1,4 +1,4 @@
-Here are some code examples on how some tasks can be accomplished. In the examples the description and code lines are shown. However full results may be omitted to conserve space. It is up to the programmer to test and repeat the examples to see the full results.
+Here are some code examples on how typeahead code may function. In the examples the description and code lines are shown. However full results may be omitted to conserve space. It is up to the programmer to test and repeat the examples to see the full results.
 
 **Notice:** 
 
