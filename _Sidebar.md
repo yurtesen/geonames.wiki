@@ -4,7 +4,7 @@
 * [Performance](https://github.com/yurtesen/geonames/wiki/Performance)
 
 **Installation**
-* [Configuration] https://github.com/yurtesen/geonames/wiki/Configuration
+* [Configuration](https://github.com/yurtesen/geonames/wiki/Configuration)
 
 **Models**
 * [GeonamesGeoname](https://github.com/yurtesen/geonames/wiki/Model:-GeonamesGeoname)
