@@ -4,6 +4,7 @@
 * [Performance](https://github.com/yurtesen/geonames/wiki/Performance)
 
 **Quickstart**
+* [Installation](https://github.com/yurtesen/geonames/wiki/Installation)
 * [Configuration](https://github.com/yurtesen/geonames/wiki/Configuration)
 * [Artisan](https://github.com/yurtesen/geonames/wiki/Artisan)
 
