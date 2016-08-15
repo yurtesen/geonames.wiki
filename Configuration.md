@@ -1,7 +1,5 @@
 There are a few configuration options worth mentioning.
 
-# Configuration
-
 The configuration options:
 
 | Option     | Default                        | Description                             |
