@@ -9,6 +9,7 @@
 * [Artisan](https://github.com/yurtesen/geonames/wiki/Artisan)
 
 **Models**
+* [Models](https://github.com/yurtesen/geonames/wiki/Models)
 * [GeonamesGeoname](https://github.com/yurtesen/geonames/wiki/Model:-GeonamesGeoname)
 
 **Examples**
