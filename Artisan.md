@@ -1,4 +1,4 @@
-# Artisan Commands
+The available artisan commands:
 
 **Install**
 Installs the migrations files to App migrations folder. Remember to execute the migrations afterwards.
