@@ -1,10 +1,7 @@
 Here are some code examples on how typeahead code may function. In the examples the description and code lines are shown. However full results may be omitted to conserve space. It is up to the programmer to test and repeat the examples to see the full results.
 
 **Notice:** 
-
-**1-** I am using full field names eg. _geonames_geonames.geoname_id_ for main table fields. This is necessary because of how laravel joins the tables (AFAIK). Otherwise there will be ambiguity in field names when two joined tables have same field name.
-
-**2-** When using a field name from a joined table using a scope, you should use the scope name as table name (in snake-case). For example _admin1()_ scope joins geonames_admin1 table but we can simply use _admin1.geoname_id_ in select fields and for _countryInfo()_ scope, we can use _country_info.geoname_id_
+Please see the [Scopes](https://github.com/yurtesen/geonames/wiki/Scopes) wiki page for more detailed information about scopes and help about some problems you may face. (eg. _'is ambiguous'_ sql error)
 
 # Typeahead
 **Typeahed is not a typewriter feature!** It is guessing of location info and showing possible results while user is typing.
