@@ -10,6 +10,7 @@
 
 **Models**
 * [Models](https://github.com/yurtesen/geonames/wiki/Models)
+* [Scopes](https://github.com/yurtesen/geonames/wiki/Scopes)
 * [GeonamesGeoname](https://github.com/yurtesen/geonames/wiki/Model:-GeonamesGeoname)
 
 **Examples**
