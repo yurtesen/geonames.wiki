@@ -2,6 +2,7 @@
 * [Home](https://github.com/yurtesen/geonames/wiki)
 * [Updating Records](https://github.com/yurtesen/geonames/wiki/Updating-Records)
 * [Performance](https://github.com/yurtesen/geonames/wiki/Performance)
+* [FAQ](https://github.com/yurtesen/geonames/wiki/Frequently-Asked-Questions)
 
 **Quickstart**
 * [Installation](https://github.com/yurtesen/geonames/wiki/Installation)
