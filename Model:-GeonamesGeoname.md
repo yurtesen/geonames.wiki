@@ -70,7 +70,7 @@ This relation returns the timeZone information about the location. Notice that t
 This relation returns the information about the country where the location resides.
 
 ```PHP
->>> GeonamesGeoname::City('Turku')->first()->country;
+>>> GeonamesGeoname::City('Turku')->first()->countryInfo;
 => Yurtesen\Geonames\Models\GeonamesCountryInfo {#876
      iso: "FI",
      iso3: "FIN",
@@ -119,12 +119,12 @@ This scope uses the admin1 code from the GeonamesGeoname model to fetch administ
    }
 ```
 
-## countryInfo
+## addCountryInfo
 
 This scope returns the basic information about the country where the location resides.
 
 ```PHP
->>> GeonamesGeoname::City('Turku')->countryInfo()->get();
+>>> GeonamesGeoname::City('Turku')->addCountryInfo()->get();
 => Illuminate\Database\Eloquent\Collection {#870
      all: [
        Yurtesen\Geonames\Models\GeonamesGeoname {#871
@@ -139,9 +139,11 @@ This scope returns the basic information about the country where the location re
 >>>
 ```
 
-## city($name, $featureCodes= ['PPLC', 'PPLA', 'PPLA2'])
+## city($name, $featureCodes= ['PPLC', 'PPLA', 'PPLA2', 'PPLA3']), country($name, $featureCodes= ['PCLI'])
 
-This scope is used to search for a city. By default it uses feature class P and feature codes PPLC, PPLA and PPLA2 which returns reasonable size towns. The optional $featureCodes array provides a way to widen the search.
+Both 'city' and 'country' scopes function similarly. The difference is, 'city' scope uses feature class 'P' and 'country' scope uses feature class 'A' and different default feature codes.
+
+City scope returns reasonable size towns. The optional $featureCodes array provides a way to widen the search. (eg. by adding PPLA4 to the array)
 
 It is recommended to create an index before using this scope. The following index seem to work fine. If you have a better index idea, please let us know.
 ALTER TABLE geonames_geonames ADD index (`feature_code`,`feature_class`,`name`);
